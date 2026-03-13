@@ -1,0 +1,3 @@
+
+class StalkConfig():
+    stalk = None

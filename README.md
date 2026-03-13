@@ -1,2 +1,2 @@
 # Handyman
-Python code for an rasberry pi between CAN of a car, digital dash of a car with HDMI and between head unit. Reads parking sensor data, camera input, etc
+A parking sensor activation system for digital dash units which support HDMI input. Switches between front and rear camera, when switching gears. Allows manual triggering of camera toggle. Prototyping stage and currently does not support "actual" cars. Supposed to have hardware which toggle HDMI on and HDMI off so the digital dash units stop reading the data that is being sent to it. Adding android auto/carplay to this would make it the best middleware between the headunit and digital dash.
